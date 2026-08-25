@@ -1,6 +1,6 @@
 # JournalMetrics
 
-![Last Commit](https://img.shields.io/github/last-commit/jiashun-wang/journalmetrics) ![Author](https://img.shields.io/badge/Author-jiashun--wang-007ec6?style=flat) ![Stars](https://img.shields.io/github/stars/jiashun-wang/journalmetrics?style=social)  ![Forks](https://img.shields.io/github/forks/jiashun-wang/journalmetrics?style=social) ![Watchers](https://img.shields.io/github/watchers/jiashun-wang/journalmetrics?style=social)
+![Last Commit](https://img.shields.io/github/last-commit/jiashun-wang/journalmetrics) ![Author](https://img.shields.io/badge/Author-jiashun--wang-007ec6?style=flat) ![Visitors](https://visitor-badge.laobi.icu/badge?page_id=jiashun-wang.journalmetrics&left_color=6f42c1&right_color=6f42c1)
 
 JournalMetrics 是一个个人维护的小型项目，旨在收录和整理主流学术期刊评级标准（如JCR分区、SCIE、EI等），方便快速查阅和对比，为投稿选刊和研究评估提供参考。
 
